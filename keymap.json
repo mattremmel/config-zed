@@ -13,7 +13,11 @@
       // "space shift-e": "workspace::ToggleLeftDock"
       // Find
       "space f f": "file_finder::Toggle",
-      "space f w": "pane::DeploySearch"
+      "space f w": "pane::DeploySearch",
+      "space g g": [
+        "task::Spawn",
+        { "task_name": "LazyGit", "reveal_target": "center" }
+      ]
     }
   },
   {
